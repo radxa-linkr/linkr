@@ -1,0 +1,9 @@
+{
+    "version": "1.7.0",
+    "download_url": "https://radxa-linkr.github.io/linkr/linkr-ota-1.7.0.bin",
+    "sha256": "2c7d9353b03e8d15a627dd7fab0c09687c6ec68f463b359a6ef281c8c87c0d97",
+    "change_log": {
+        "en": "v1.7.0",
+        "zh": "v1.7.0"
+    }
+}
